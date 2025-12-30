@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://2s3v5xk3z4v5rweeom2ujbawd9gdnurvm96e798785isgzyq1m-h842232647.scf.usercontent.goog/39c56fce-0d57-4fd3-bf65-d8e985162b98 -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjJkYmE3M2IxMjU1ZjVkYjU2ZDZhODNhYmE5YTA2Zjg5YzAwMDI1ZDciLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI1Zjc3MjQ3OTlhMmUtVXBkYXRpbmdfU3VnZ2VzdGlvbl9mb3JfSW1wcm92ZW1lbnRfSW50ZXJhY3RpdmVfVEguaHRtbC04MTgifSwiZXhwIjoxNzY1OTU1MzQ5LCJpYXQiOjE3NjU5NTE3NDksImFsZyI6IlJTMjU2In0.aNQv7h_mHCMGVQcVXxlH3udtzPdxXS5vWeevPl9HwfnQOQiNHiBPF6YBzsU5x1-_5MiFnnNetitCrfnMeylx8s4SXD_CAVAzIb6ENfXpahcmXszO_x6ls8hw9Xe_DRYrc8-4rdQvIqHi7_7h6Cvi2NquGYd4aaDQaXhNhrkIZVoGej6Q72XBJxNFf5BKNqObSYRhGZnJQzufKuV7vp0ggeLMMcXbWYGPAUqHZurlLPTyAQ7xEH6RtHMGIkicA22tnmUPRNsdpykePTWUr9yPC4H2yvxTbIiUDpt1JHlK9sDnmNlXn_-H_ym4pzkht9nbrAabLWng2dn-4Gv3vbDyVw","5f7724799a2e-Updating_Suggestion_for_Improvement_Interactive_TH.html-818")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือแบบโต้ตอบ: การอัปเดตส่วนข้อเสนอแนะเพื่อการปรับปรุง</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f8fafc; /* warm/neutral light background */
+        }
+
+        .highlight-pulse {
+            animation: pulse-border 2s infinite;
+            border-color: #3b82f6 !important;
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.3);
+            z-index: 10;
+            position: relative;
+            background-color: #eff6ff;
+        }
+
+        @keyframes pulse-border {
+            0% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); }
+            70% { box-shadow: 0 0 0 6px rgba(59, 130, 246, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); }
+        }
+
+        /* Virtual UI Styles */
+        .virtual-ui-container {
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            background: #e2e8f0; /* Window bg */
+            font-size: 0.8rem;
+            color: #1e293b;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .ui-tab {
+            padding: 8px 16px;
+            background: #cbd5e1;
+            border-top-left-radius: 4px;
+            border-top-right-radius: 4px;
+            margin-right: 2px;
+            cursor: default;
+        }
+        .ui-tab.active {
+            background: #ffffff;
+            font-weight: bold;
+            border-top: 3px solid #3b82f6;
+        }
+
+        .ui-toolbar-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 4px 8px;
+            border: 1px solid transparent;
+            border-radius: 4px;
+        }
+        .ui-toolbar-btn:hover {
+            background-color: #cbd5e1;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 200px;
+            margin: 0 auto;
+            height: 200px;
+        }
+    </style>
+    <!-- Chosen Palette: Slate & Blue (Enterprise Software Theme) - Background: Slate-50, Text: Slate-800, Accents: Blue-600, Warning: Amber-600 -->
+    <!-- Application Structure Plan: 
+         1. Header & Context: Clear title and purpose.
+         2. Interactive Workflow Selector (Internal vs External): Allows user to toggle between the two main processes described in the report.
+         3. Dynamic Workspace:
+            - Left Column: Interactive Step-by-Step Guide. Users click steps to 'advance'.
+            - Right Column: A "Virtual UI" Simulation. This mimics the software interface. Elements highlight based on the active step to provide visual context.
+            - Progress Visualization: A Chart.js Donut chart tracks the user's progress through the selected workflow to encourage completion.
+         4. Key Information Blocks: Warnings and additional help links placed logically around the workflow.
+         This structure transforms a linear text manual into an explorable, visual simulation, improving retention of the procedural tasks.
+    -->
+    <!-- Visualization & Content Choices:
+         - Virtual UI (HTML/CSS): Replaces static screenshots with a dynamic layout that highlights relevant fields (Input: Text -> Goal: Visual Context -> Interaction: Highlight on step select -> Justification: Clearer than static images).
+         - Progress Chart (Chart.js): Shows completion % of the current guide (Input: Step count -> Goal: Engagement -> Interaction: Updates on click -> Justification: Gamification of learning).
+         - Logic Buttons (HTML/JS): Toggle Internal/External modes (Input: Categories -> Goal: Navigation -> Interaction: Switch content -> Justification: User controls the flow).
+         - CONFIRMATION: NO SVG graphics used. NO Mermaid JS used.
+    -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.z-20{z-index:20}.col-span-2{grid-column:span 2 / span 2}.mx-1{margin-left:0.25rem;margin-right:0.25rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-24{height:6rem}.h-3{height:0.75rem}.h-8{height:2rem}.h-auto{height:auto}.h-6{height:1.5rem}.w-3{width:0.75rem}.w-full{width:100%}.w-px{width:1px}.w-6{width:1.5rem}.max-w-7xl{max-width:80rem}.flex-shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.cursor-pointer{cursor:pointer}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-400{--tw-border-opacity:1;border-color:rgb(148 163 184 / var(--tw-border-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-400{--tw-bg-opacity:1;background-color:rgb(148 163 184 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-slate-200{--tw-gradient-from:#e2e8f0 var(--tw-gradient-from-position);--tw-gradient-to:rgb(226 232 240 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-slate-300{--tw-gradient-to:#cbd5e1 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pl-4{padding-left:1rem}.pt-2{padding-top:0.5rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tracking-wide{letter-spacing:0.025em}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}@media (min-width: 768px){.md\:col-span-1{grid-column:span 1 / span 1}.md\:mt-0{margin-top:0px}.md\:h-\[500px\]{height:500px}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style></head>
+<body class="text-slate-800">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm border-b border-slate-200 sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold text-slate-800">คู่มือการใช้งาน: ส่วนข้อเสนอแนะเพื่อการปรับปรุง</h1>
+                <p class="text-sm text-slate-500">SAFIR &gt; Events &gt; New Event &gt; Suggestion for Improvement</p>
+            </div>
+            <div class="mt-4 md:mt-0 flex gap-2">
+                <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-semibold rounded-full border border-blue-200">Interactive Guide</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+        <!-- Left Column: Controls & Instructions (4 cols) -->
+        <div class="lg:col-span-4 space-y-6">
+            
+            <!-- Context Box -->
+            <div class="bg-white p-6 rounded-lg shadow border border-slate-200">
+                <h2 class="font-bold text-lg mb-2 text-slate-700">ภาพรวม (Overview)</h2>
+                <p class="text-sm text-slate-600 mb-4">
+                    ส่วนนี้ใช้สำหรับจัดการรายงานเหตุการณ์ประเภท <strong>ข้อเสนอแนะเพื่อการปรับปรุง</strong> ท่านสามารถเลือกบันทึกได้เพียงประเภทเดียวเท่านั้นต่อหนึ่งรายงาน:
+                </p>
+                <div class="p-3 bg-amber-50 border-l-4 border-amber-500 text-amber-800 text-sm">
+                    <strong>ข้อควรระวัง:</strong> เมื่อเลือกประเภท (ภายใน/ภายนอก) แล้ว บันทึกทั้งหมดในแท็บนี้จะถูกจัดอยู่ในประเภทเดียวกัน
+                </div>
+            </div>
+
+            <!-- Workflow Selector -->
+            <div class="bg-white p-6 rounded-lg shadow border border-slate-200">
+                <h3 class="font-bold text-md mb-4 text-slate-700">เลือกประเภทการดำเนินการ:</h3>
+                <div class="flex flex-col gap-3">
+                    <button onclick="setMode(&#39;internal&#39;)" id="btn-mode-internal" class="flex items-center justify-between w-full p-4 rounded-lg border-2 border-blue-500 bg-blue-50 text-blue-700 transition-all shadow-md">
+                        <span class="font-semibold">1. ข้อเสนอแนะภายใน (Internal)</span>
+                        <span class="text-2xl">🏢</span>
+                    </button>
+                    <button onclick="setMode(&#39;external&#39;)" id="btn-mode-external" class="flex items-center justify-between w-full p-4 rounded-lg border-2 border-slate-200 text-slate-600 hover:bg-slate-50 transition-all">
+                        <span class="font-semibold">2. ข้อเสนอแนะภายนอก (External)</span>
+                        <span class="text-2xl">🌍</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Progress Chart -->
+            <div class="bg-white p-6 rounded-lg shadow border border-slate-200 flex flex-col items-center">
+                <h3 class="font-bold text-sm text-slate-500 mb-2 uppercase tracking-wide">ความคืบหน้าการเรียนรู้</h3>
+                <div class="chart-container">
+                    <canvas id="progressChart" width="160" height="160" style="display: block; box-sizing: border-box; height: 200px; width: 200px;"></canvas>
+                </div>
+                <p id="progress-text" class="mt-2 font-bold text-xl text-slate-700">0%</p>
+                <p class="text-xs text-slate-400 text-center mt-1">คลิกที่ขั้นตอนด้านขวาเพื่อทำรายการ</p>
+            </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Simulator (8 cols) -->
+        <div class="lg:col-span-8 space-y-6">
+
+            <!-- Instruction Step Header -->
+            <div class="bg-white p-4 rounded-lg shadow border-l-4 border-blue-600 flex justify-between items-center">
+                <div>
+                    <h2 id="step-title" class="text-xl font-bold text-slate-800">ขั้นตอนการเพิ่มข้อเสนอแนะภายใน (Internal)</h2>
+                    <p id="step-desc" class="text-slate-500 text-sm">ทำตามขั้นตอนด้านล่างเพื่อเรียนรู้วิธีการใช้งาน</p>
+                </div>
+                <button onclick="resetSteps()" class="text-sm text-blue-600 hover:underline">เริ่มใหม่ ↺</button>
+            </div>
+
+            <!-- Interactive Split: Steps vs Visual -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Steps List -->
+                <div id="steps-container" class="space-y-2"><div class="p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 bg-white">
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 border-slate-300 bg-white">
+                        <span class="text-slate-400 text-xs">1</span>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        1. คลิกแท็บ <strong>Suggestion For Improvement</strong>
+                    </div>
+                </div><div class="p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 bg-white">
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 border-slate-300 bg-white">
+                        <span class="text-slate-400 text-xs">2</span>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        2. ตรวจสอบว่าตัวเลือก <strong>Internal</strong> ถูกเลือกอยู่
+                    </div>
+                </div><div class="p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 bg-white">
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 border-slate-300 bg-white">
+                        <span class="text-slate-400 text-xs">3</span>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        3. คลิกปุ่ม <strong>Add</strong> เพื่อเริ่มเพิ่มรายการ
+                    </div>
+                </div><div class="p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 bg-white">
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 border-slate-300 bg-white">
+                        <span class="text-slate-400 text-xs">4</span>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        4. เลือก <strong>Suggestion Code</strong> จากรายการ
+                    </div>
+                </div><div class="p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 bg-white">
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 border-slate-300 bg-white">
+                        <span class="text-slate-400 text-xs">5</span>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        5. กรอกรายละเอียดในช่อง <strong>Comments</strong>
+                    </div>
+                </div><div class="p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 bg-white">
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 border-slate-300 bg-white">
+                        <span class="text-slate-400 text-xs">6</span>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        6. คลิกปุ่ม <strong>OK</strong> เพื่อยืนยันข้อมูล
+                    </div>
+                </div><div class="p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 bg-white">
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 border-slate-300 bg-white">
+                        <span class="text-slate-400 text-xs">7</span>
+                    </div>
+                    <div class="text-sm text-slate-600">
+                        7. คลิกปุ่ม <strong>Save</strong> ที่แถบเครื่องมือด้านบน
+                    </div>
+                </div></div>
+
+                <!-- Virtual Interface Mockup -->
+                <div class="virtual-ui-container relative bg-slate-100 flex flex-col h-auto md:h-[500px]">
+                    
+                    <!-- Virtual Window Header -->
+                    <div class="bg-gradient-to-r from-slate-200 to-slate-300 p-2 flex items-center justify-between border-b border-slate-400">
+                        <span class="text-xs font-bold text-slate-600">Suggestion for Improvement - SAFIR Event</span>
+                        <div class="flex gap-1">
+                            <div class="w-3 h-3 rounded-full bg-slate-400"></div>
+                            <div class="w-3 h-3 rounded-full bg-slate-400"></div>
+                        </div>
+                    </div>
+
+                    <!-- Toolbar -->
+                    <div class="bg-slate-50 border-b border-slate-300 p-2 flex gap-4 overflow-x-auto">
+                        <div class="ui-toolbar-btn cursor-pointer" id="ui-btn-new">
+                            <span class="text-xl">📄</span><span class="text-[10px]">New</span>
+                        </div>
+                        <div class="ui-toolbar-btn cursor-pointer" id="ui-btn-save">
+                            <span class="text-xl">💾</span><span class="text-[10px]">Save</span>
+                        </div>
+                        <div class="h-8 w-px bg-slate-300 mx-1"></div>
+                        <div class="ui-toolbar-btn text-slate-400">
+                            <span class="text-xl">🖨️</span><span class="text-[10px]">Print</span>
+                        </div>
+                    </div>
+
+                    <!-- Tabs -->
+                    <div class="bg-slate-200 pt-2 px-2 flex text-xs border-b border-slate-400">
+                        <div class="ui-tab text-slate-500">General</div>
+                        <div class="ui-tab active text-slate-800" id="ui-tab-sfi">Suggestion For Improvement</div>
+                        <div class="ui-tab text-slate-500">Feedback</div>
+                        <div class="ui-tab text-slate-500">Documents</div>
+                    </div>
+
+                    <!-- Content Area -->
+                    <div class="bg-white p-4 flex-grow overflow-y-auto relative">
+                        
+                        <!-- Radio Options -->
+                        <div class="flex gap-6 mb-4 border-b border-slate-100 pb-2">
+                            <label class="flex items-center gap-2 cursor-pointer p-1 rounded transition-colors" id="ui-radio-internal-wrapper">
+                                <input type="radio" name="ui-type" checked="" id="ui-radio-internal">
+                                <span class="text-sm font-medium">Internal (ภายใน)</span>
+                            </label>
+                            <label class="flex items-center gap-2 cursor-pointer p-1 rounded transition-colors" id="ui-radio-external-wrapper">
+                                <input type="radio" name="ui-type" id="ui-radio-external">
+                                <span class="text-sm font-medium">External (ภายนอก)</span>
+                            </label>
+                        </div>
+
+                        <!-- External Only Fields (Hidden by default) -->
+                        <div id="ui-external-fields" class="grid grid-cols-2 gap-4 mb-4 bg-slate-50 p-3 rounded border border-slate-200 hidden">
+                            <div class="col-span-2 md:col-span-1 p-1 rounded transition-colors" id="ui-field-source">
+                                <label class="block text-xs font-bold text-slate-500 mb-1">* Source (แหล่งที่มา):</label>
+                                <select class="w-full text-xs border border-slate-300 rounded p-1">
+                                    <option>Select Source...</option>
+                                    <option>Barber International Ltd.</option>
+                                    <option>Customer A</option>
+                                </select>
+                            </div>
+                            <div class="col-span-2 md:col-span-1 p-1 rounded transition-colors" id="ui-field-date">
+                                <label class="block text-xs font-bold text-slate-500 mb-1">* Date (วันที่):</label>
+                                <input type="date" class="w-full text-xs border border-slate-300 rounded p-1" value="2014-01-29">
+                            </div>
+                        </div>
+
+                        <!-- Grid/Table Placeholder -->
+                        <div class="border border-slate-300 rounded mb-4 h-24 bg-slate-50 flex items-center justify-center text-slate-400 text-xs">
+                            [ รายการข้อเสนอแนะที่บันทึกไว้จะแสดงที่นี่ ]
+                        </div>
+
+                        <!-- Entry Form Area -->
+                        <div class="border-t border-slate-200 pt-2">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold text-slate-700">รายละเอียดรายการ</span>
+                                <div class="flex gap-2">
+                                    <button class="bg-slate-200 border border-slate-300 px-2 py-1 text-xs rounded hover:bg-slate-300 transition-colors" id="ui-btn-add">Add</button>
+                                    <button class="bg-slate-100 border border-slate-300 px-2 py-1 text-xs rounded text-slate-400">Edit</button>
+                                    <button class="bg-slate-100 border border-slate-300 px-2 py-1 text-xs rounded text-slate-400">Delete</button>
+                                </div>
+                            </div>
+
+                            <div class="space-y-3 p-2 bg-slate-50 rounded border border-slate-100">
+                                <div id="ui-field-code" class="p-1 rounded transition-colors">
+                                    <label class="block text-xs font-bold text-slate-500 mb-1">* Suggestion Code:</label>
+                                    <select class="w-full text-xs border border-slate-300 rounded p-1">
+                                        <option>Select Code...</option>
+                                        <option>Critical operations and task analysis</option>
+                                        <option>Knowledge and skill training</option>
+                                    </select>
+                                </div>
+                                <div id="ui-field-comments" class="p-1 rounded transition-colors">
+                                    <label class="block text-xs font-bold text-slate-500 mb-1">Comments:</label>
+                                    <textarea class="w-full text-xs border border-slate-300 rounded p-1 h-16" placeholder="Enter details..."></textarea>
+                                </div>
+                                <div class="flex justify-end gap-2 mt-2">
+                                    <button class="bg-blue-600 text-white px-3 py-1 text-xs rounded shadow-sm hover:bg-blue-700 transition-colors" id="ui-btn-ok">OK</button>
+                                    <button class="bg-white border border-slate-300 px-3 py-1 text-xs rounded shadow-sm">Cancel</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Help & Links Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+                <div class="bg-indigo-50 p-5 rounded-lg border border-indigo-100">
+                    <h3 class="font-bold text-indigo-800 mb-2">💡 Tips &amp; Tricks</h3>
+                    <ul class="text-sm text-indigo-700 space-y-1 list-disc pl-4">
+                        <li>ข้อเสนอแนะภายนอกมักใช้สำหรับ <strong>'Customer Remarks'</strong></li>
+                        <li>ข้อมูลในช่อง Source จะมาจากฐานข้อมูลคู่ค้า (Vendors/Customers)</li>
+                        <li>อย่าลืมกด Save ที่แถบเครื่องมือด้านบนสุดหลังจากกด OK</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-lg border border-slate-200">
+                    <h3 class="font-bold text-slate-700 mb-2">หัวข้อที่เกี่ยวข้อง (Related Topics)</h3>
+                    <div class="text-sm text-blue-600 space-y-1 flex flex-col">
+                        <a href="blob:https://2s3v5xk3z4v5rweeom2ujbawd9gdnurvm96e798785isgzyq1m-h842232647.scf.usercontent.goog/39c56fce-0d57-4fd3-bf65-d8e985162b98#" class="hover:underline">Create new Event Report - Non-Conformity</a>
+                        <a href="blob:https://2s3v5xk3z4v5rweeom2ujbawd9gdnurvm96e798785isgzyq1m-h842232647.scf.usercontent.goog/39c56fce-0d57-4fd3-bf65-d8e985162b98#" class="hover:underline">Update the Corrective Action section</a>
+                        <a href="blob:https://2s3v5xk3z4v5rweeom2ujbawd9gdnurvm96e798785isgzyq1m-h842232647.scf.usercontent.goog/39c56fce-0d57-4fd3-bf65-d8e985162b98#" class="hover:underline">Update the Preventive Action section</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Data Structure
+        const stepsData = {
+            internal: [
+                { id: 1, text: "1. คลิกแท็บ <strong>Suggestion For Improvement</strong>", target: "ui-tab-sfi" },
+                { id: 2, text: "2. ตรวจสอบว่าตัวเลือก <strong>Internal</strong> ถูกเลือกอยู่", target: "ui-radio-internal-wrapper" },
+                { id: 3, text: "3. คลิกปุ่ม <strong>Add</strong> เพื่อเริ่มเพิ่มรายการ", target: "ui-btn-add" },
+                { id: 4, text: "4. เลือก <strong>Suggestion Code</strong> จากรายการ", target: "ui-field-code" },
+                { id: 5, text: "5. กรอกรายละเอียดในช่อง <strong>Comments</strong>", target: "ui-field-comments" },
+                { id: 6, text: "6. คลิกปุ่ม <strong>OK</strong> เพื่อยืนยันข้อมูล", target: "ui-btn-ok" },
+                { id: 7, text: "7. คลิกปุ่ม <strong>Save</strong> ที่แถบเครื่องมือด้านบน", target: "ui-btn-save" }
+            ],
+            external: [
+                { id: 1, text: "1. คลิกแท็บ <strong>Suggestion For Improvement</strong>", target: "ui-tab-sfi" },
+                { id: 2, text: "2. เลือกตัวเลือก <strong>External</strong>", target: "ui-radio-external-wrapper" },
+                { id: 3, text: "3. ระบุ <strong>Source</strong> (แหล่งที่มา) และ <strong>Date</strong> (วันที่)", target: ["ui-field-source", "ui-field-date"] },
+                { id: 4, text: "4. คลิกปุ่ม <strong>Add</strong>", target: "ui-btn-add" },
+                { id: 5, text: "5. เลือก <strong>Suggestion Code</strong>", target: "ui-field-code" },
+                { id: 6, text: "6. กรอกรายละเอียดในช่อง <strong>Comments</strong>", target: "ui-field-comments" },
+                { id: 7, text: "7. คลิกปุ่ม <strong>OK</strong>", target: "ui-btn-ok" },
+                { id: 8, text: "8. คลิกปุ่ม <strong>Save</strong> ที่แถบเครื่องมือด้านบน", target: "ui-btn-save" }
+            ]
+        };
+
+        // State Management
+        let currentMode = 'internal';
+        let progress = { internal: 0, external: 0 };
+        let activeStepIndex = -1; // -1 means none active
+
+        // Chart Instance
+        let progressChart = null;
+
+        // Initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            initChart();
+            setMode('internal');
+        });
+
+        function initChart() {
+            const ctx = document.getElementById('progressChart').getContext('2d');
+            progressChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Completed', 'Remaining'],
+                    datasets: [{
+                        data: [0, 100],
+                        backgroundColor: ['#3b82f6', '#cbd5e1'],
+                        borderWidth: 0,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '75%',
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: { enabled: false }
+                    }
+                }
+            });
+        }
+
+        // Mode Switching Logic
+        function setMode(mode) {
+            currentMode = mode;
+            activeStepIndex = -1;
+            
+            // Update Toggle Buttons
+            const btnInternal = document.getElementById('btn-mode-internal');
+            const btnExternal = document.getElementById('btn-mode-external');
+            
+            if (mode === 'internal') {
+                btnInternal.className = "flex items-center justify-between w-full p-4 rounded-lg border-2 border-blue-500 bg-blue-50 text-blue-700 transition-all shadow-md";
+                btnExternal.className = "flex items-center justify-between w-full p-4 rounded-lg border-2 border-slate-200 text-slate-600 hover:bg-slate-50 transition-all";
+                document.getElementById('step-title').innerText = "ขั้นตอนการเพิ่มข้อเสนอแนะภายใน (Internal)";
+                document.getElementById('ui-external-fields').classList.add('hidden');
+                document.getElementById('ui-radio-internal').checked = true;
+            } else {
+                btnInternal.className = "flex items-center justify-between w-full p-4 rounded-lg border-2 border-slate-200 text-slate-600 hover:bg-slate-50 transition-all";
+                btnExternal.className = "flex items-center justify-between w-full p-4 rounded-lg border-2 border-blue-500 bg-blue-50 text-blue-700 transition-all shadow-md";
+                document.getElementById('step-title').innerText = "ขั้นตอนการเพิ่มข้อเสนอแนะภายนอก (External)";
+                document.getElementById('ui-external-fields').classList.remove('hidden');
+                document.getElementById('ui-radio-external').checked = true;
+            }
+
+            renderSteps();
+            updateProgress();
+            clearHighlights();
+        }
+
+        // Render Steps List
+        function renderSteps() {
+            const container = document.getElementById('steps-container');
+            container.innerHTML = '';
+            
+            const steps = stepsData[currentMode];
+            
+            steps.forEach((step, index) => {
+                const stepEl = document.createElement('div');
+                stepEl.className = `p-3 rounded border border-slate-200 cursor-pointer transition-all hover:bg-blue-50 flex items-center gap-3 ${index === activeStepIndex ? 'bg-blue-50 border-blue-300 shadow-sm' : 'bg-white'}`;
+                stepEl.onclick = () => activateStep(index);
+                
+                // Check circle
+                const checkClass = index <= activeStepIndex ? 'bg-blue-600 border-blue-600' : 'border-slate-300 bg-white';
+                const checkContent = index <= activeStepIndex ? '<span class="text-white text-xs">✓</span>' : `<span class="text-slate-400 text-xs">${index + 1}</span>`;
+
+                stepEl.innerHTML = `
+                    <div class="w-6 h-6 rounded-full border flex items-center justify-center flex-shrink-0 ${checkClass}">
+                        ${checkContent}
+                    </div>
+                    <div class="text-sm ${index <= activeStepIndex ? 'text-blue-900 font-medium' : 'text-slate-600'}">
+                        ${step.text}
+                    </div>
+                `;
+                
+                container.appendChild(stepEl);
+            });
+        }
+
+        // Activate Step & Highlight UI
+        function activateStep(index) {
+            activeStepIndex = index;
+            renderSteps();
+            updateProgress();
+            
+            // Handle Highlights
+            clearHighlights();
+            const step = stepsData[currentMode][index];
+            const targets = Array.isArray(step.target) ? step.target : [step.target];
+            
+            targets.forEach(targetId => {
+                const el = document.getElementById(targetId);
+                if (el) {
+                    el.classList.add('highlight-pulse');
+                    // Ensure specific interactions for logic simulation
+                    if (targetId === 'ui-radio-external-wrapper') {
+                        document.getElementById('ui-radio-external').checked = true;
+                        document.getElementById('ui-external-fields').classList.remove('hidden');
+                    }
+                    if (targetId === 'ui-radio-internal-wrapper') {
+                        document.getElementById('ui-radio-internal').checked = true;
+                        document.getElementById('ui-external-fields').classList.add('hidden');
+                    }
+                }
+            });
+        }
+
+        function clearHighlights() {
+            const highlighted = document.querySelectorAll('.highlight-pulse');
+            highlighted.forEach(el => el.classList.remove('highlight-pulse'));
+        }
+
+        function updateProgress() {
+            const total = stepsData[currentMode].length;
+            // Progress is based on active index + 1
+            const completed = activeStepIndex + 1;
+            const pct = Math.round((completed / total) * 100);
+            
+            document.getElementById('progress-text').innerText = `${pct}%`;
+            
+            // Update Chart
+            progressChart.data.datasets[0].data = [pct, 100 - pct];
+            progressChart.update();
+        }
+
+        function resetSteps() {
+            activeStepIndex = -1;
+            renderSteps();
+            updateProgress();
+            clearHighlights();
+            // Reset UI state if needed
+            if(currentMode === 'internal') {
+                document.getElementById('ui-radio-internal').checked = true;
+                document.getElementById('ui-external-fields').classList.add('hidden');
+            } else {
+                document.getElementById('ui-radio-external').checked = true;
+                document.getElementById('ui-external-fields').classList.remove('hidden');
+            }
+        }
+
+    </script>
+
+</body></html>
